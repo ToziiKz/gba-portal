@@ -1,0 +1,2 @@
+-- NOTE: Optional migration file for tracking changes.
+-- For the MVP we keep using supabase/schema.sql as the canonical script.
